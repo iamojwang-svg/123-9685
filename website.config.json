@@ -1,15 +1,18 @@
 {
   "site": {
     "name": "Flipp FX",
-    "tagline": "We Keep It Lifting Others",
-    "description": "Professional forex trading signals, education, and community. Join thousands of traders achieving consistent profits with our expert analysis and mentorship programs.",
-    "ogImage": "/hero-bg.png",
-    "twitterHandle": "@flippfx",
+    "tagline": "Master the Markets with Precision",
+    "description": "Flipp Fx is a Kenyan-based trading brand built to equip traders with clarity, structure, and execution. Advanced Price Action Execution (A.P.A.E) for consistent results.",
+    "ogImage": "/hero-bg.jpg",
+    "twitterHandle": "@flipp__fx",
     "contact": {
-      "email": "support@flippfx.com",
+      "email": "iamojwang@gmail.com",
       "company": "Flipp FX",
-      "address": "",
-      "telegram": "https://t.me/flippfx"
+      "address": "Nairobi, Kenya",
+      "telegram": "https://t.me/FlippAcademy",
+      "whatsapp": "http://wa.me/254792611133",
+      "instagram": "@flipp__fx",
+      "tiktok": "@flipp__fx"
     },
     "legal": {
       "privacyPolicy": "/privacy",
