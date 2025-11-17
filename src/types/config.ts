@@ -13,6 +13,7 @@ export interface SiteConfig {
     email: string;
     company: string;
     address: string;
+    telegram?: string;
   };
 
   legal: {

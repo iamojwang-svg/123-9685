@@ -1,14 +1,15 @@
 {
   "site": {
-    "name": "Minimal Starter",
-    "tagline": "Your Creative Canvas",
-    "description": "A clean, minimal starter template providing the perfect foundation for your next project. Built with modern tools and ready for your creativity.",
-    "ogImage": "/og-image.png",
-    "twitterHandle": "",
+    "name": "Flipp FX",
+    "tagline": "We Keep It Lifting Others",
+    "description": "Professional forex trading signals, education, and community. Join thousands of traders achieving consistent profits with our expert analysis and mentorship programs.",
+    "ogImage": "/hero-bg.png",
+    "twitterHandle": "@flippfx",
     "contact": {
-      "email": "contact@example.com",
-      "company": "Your Company",
-      "address": ""
+      "email": "support@flippfx.com",
+      "company": "Flipp FX",
+      "address": "",
+      "telegram": "https://t.me/flippfx"
     },
     "legal": {
       "privacyPolicy": "/privacy",
